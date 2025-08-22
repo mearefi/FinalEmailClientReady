@@ -1,0 +1,10 @@
+package com.milou.cli.model;
+public class User {
+    public long id;
+    public String name;
+    public String email;
+    public String passwordHash;
+    public User(long id, String name, String email, String passwordHash) {
+        this.id = id; this.name = name; this.email = email; this.passwordHash = passwordHash;
+    }
+}
